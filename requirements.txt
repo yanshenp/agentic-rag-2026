@@ -1,0 +1,13 @@
+langgraph
+langchain
+langchain-groq
+langchain-community
+langchain-huggingface
+langchain-chroma
+chromadb
+streamlit
+python-dotenv
+pypdf
+sentence-transformers
+tiktoken
+tavily-python

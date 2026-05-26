@@ -1,0 +1,23 @@
+# Environments
+.env
+.venv/
+env/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Project Specific
+misc/
+chroma_db/
+data/
+.processed_files.json
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
